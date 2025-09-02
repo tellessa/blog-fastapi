@@ -1,6 +1,6 @@
 # FastAPI Blog
 
-This is a simple blog application created using FastAPI.
+This is a simple blog application created using FastAPI, with a frontend powered by React.
 
 ## Technologies Used
 
@@ -10,6 +10,7 @@ This is a simple blog application created using FastAPI.
 - Jinja2
 - Pydantic
 - SQLite
+- React
 
 ## File Structure
 
@@ -21,6 +22,9 @@ This is a simple blog application created using FastAPI.
 ├── models.py
 ├── requirements.txt
 ├── schemas.py
+├── static
+│   └── js
+│       └── app.js
 ├── templates
 │   ├── base.html
 │   └── index.html
