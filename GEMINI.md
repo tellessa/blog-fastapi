@@ -1,15 +1,17 @@
 # FastAPI Blog
 
-This is a simple blog application created using FastAPI, with a frontend powered by React.
+> **Note:** This file should be updated to reflect any significant changes to the project's architecture, dependencies, or setup.
+
+This is a simple blog application created using FastAPI, with a frontend powered by a Vite-based React application.
 
 ## Technologies Used
 
 - FastAPI
 - Uvicorn
 - SQLAlchemy
-- Jinja2
 - Pydantic
 - SQLite
+- Vite
 - React
 
 ## File Structure
@@ -22,25 +24,45 @@ This is a simple blog application created using FastAPI, with a frontend powered
 ├── models.py
 ├── requirements.txt
 ├── schemas.py
-├── static
-│   └── js
-│       └── app.js
-├── templates
-│   ├── base.html
-│   └── index.html
+├── frontend
+│   ├── dist
+│   ├── node_modules
+│   ├── public
+│   ├── src
+│   │   └── App.jsx
+│   ├── package.json
+│   └── vite.config.js
 └── venv
 ```
 
 ## How to run the application
 
-1. Install the dependencies:
+### Development
 
-```
-pip install -r requirements.txt
-```
+1. **Start the FastAPI Backend:**
 
-2. Run the application:
+   ```
+   uvicorn main:app --reload
+   ```
 
-```
-uvicorn main:app --reload
-```
+2. **Start the Vite Frontend Development Server:**
+
+   ```
+   cd frontend
+   npm run dev
+   ```
+
+### Production
+
+1. **Build the Frontend:**
+
+   ```
+   cd frontend
+   npm run build
+   ```
+
+2. **Run the Backend:**
+
+   ```
+   uvicorn main:app
+   ```
